@@ -19,7 +19,7 @@ output-metadata.json
 
 # IntelliJ
 *.iml
-.idea/
+.ideal/
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
